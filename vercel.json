@@ -193,11 +193,12 @@
       "source": "/html/index.html",
       "destination": "/",
       "statusCode": 301
-    },
+    }
+  ],
+  "rewrites": [
     {
-      "source": "/pricing",
-      "destination": "/#pricing",
-      "statusCode": 301
+      "source": "/terms",
+      "destination": "/html/terms-and-conditions.html"
     }
   ]
 }

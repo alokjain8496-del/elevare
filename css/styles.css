@@ -20173,6 +20173,267 @@ body { letter-spacing: 0.01em; }
   }
 }
 
+/* Transparent Listing & Builder Pricing Page */
+.pricing-table-card {
+  background: #ffffff;
+  border: 1px solid rgba(29, 41, 57, 0.1);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(29, 41, 57, 0.08);
+}
+.pricing-table-head {
+  background: var(--elevare-navy);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.pricing-table-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(224, 109, 59, 0.2);
+  border: 1px solid rgba(224, 109, 59, 0.52);
+  color: #f9b08e;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.pricing-rate-table {
+  --bs-table-bg: transparent;
+  vertical-align: middle;
+}
+.pricing-rate-table thead th {
+  background: #f8f5ef;
+  color: rgba(29, 41, 57, 0.72);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(29, 41, 57, 0.1);
+  white-space: nowrap;
+}
+.pricing-rate-table tbody td {
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(29, 41, 57, 0.08);
+}
+.pricing-rate-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.pricing-row-featured {
+  background: rgba(245, 239, 230, 0.55);
+}
+.pricing-tier-size {
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--elevare-navy);
+  white-space: nowrap;
+}
+.pricing-popular-tag {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--elevare-terracotta);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+.pricing-tier-desc {
+  color: rgba(29, 41, 57, 0.74);
+  font-size: 0.94rem;
+}
+.pricing-tier-amount {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--elevare-navy);
+  white-space: nowrap;
+}
+.pricing-tier-unit {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: rgba(29, 41, 57, 0.7);
+}
+.pricing-row-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(29, 41, 57, 0.2);
+  background: #ffffff;
+  color: var(--elevare-navy);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.pricing-row-cta:hover {
+  border-color: var(--elevare-terracotta);
+  background: var(--elevare-terracotta);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+.pricing-row-cta-primary {
+  background: var(--elevare-terracotta);
+  border-color: var(--elevare-terracotta);
+  color: #ffffff;
+}
+.pricing-row-cta-primary:hover {
+  background: var(--elevare-terracotta-dark);
+  border-color: var(--elevare-terracotta-dark);
+  color: #ffffff;
+}
+
+.pricing-included-card {
+  background: #ffffff;
+  border: 1px solid rgba(29, 41, 57, 0.1);
+  border-radius: 22px;
+  padding: 34px 32px;
+  box-shadow: 0 12px 30px rgba(29, 41, 57, 0.06);
+}
+.pricing-checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 24px;
+}
+.pricing-check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--elevare-cream);
+  border: 1px solid rgba(29, 41, 57, 0.07);
+}
+.pricing-check-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--elevare-terracotta);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.pricing-check-item strong {
+  display: block;
+  color: var(--elevare-navy);
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+.pricing-check-item span {
+  display: block;
+  color: rgba(29, 41, 57, 0.74);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.pricing-travel-card {
+  background: var(--elevare-navy);
+  border-radius: 22px;
+  padding: 34px 28px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 16px 38px rgba(29, 41, 57, 0.18);
+}
+.pricing-travel-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f9b08e;
+}
+.pricing-travel-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pricing-travel-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.pricing-travel-zone {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.pricing-travel-fee {
+  flex-shrink: 0;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.pricing-travel-free {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(224, 109, 59, 0.25);
+  border: 1px solid rgba(224, 109, 59, 0.6);
+  color: #ffd3be;
+}
+
+.pricing-disclaimer-note {
+  background: #ffffff;
+  border-left: 4px solid var(--elevare-terracotta);
+  border-radius: 12px;
+  padding: 16px 22px;
+  color: rgba(29, 41, 57, 0.76);
+  font-size: 0.92rem;
+  box-shadow: 0 6px 18px rgba(29, 41, 57, 0.04);
+}
+.pricing-disclaimer-note a {
+  color: var(--elevare-navy);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pricing-disclaimer-note a:hover {
+  color: var(--elevare-terracotta);
+}
+
+@media (max-width: 767.98px) {
+  .pricing-table-head {
+    padding: 20px;
+  }
+  .pricing-rate-table thead th,
+  .pricing-rate-table tbody td {
+    padding: 14px 16px;
+  }
+  .pricing-included-card,
+  .pricing-travel-card {
+    padding: 24px 20px;
+  }
+  .pricing-checklist-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+
 
 
 

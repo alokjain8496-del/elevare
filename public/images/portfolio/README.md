@@ -10,11 +10,11 @@ Currently populated with optimized high-resolution WebP photography from the **L
 | File | Category | Source / Usage |
 | --- | --- | --- |
 | `interior-hdr-calgary-kitchen.webp` | `Interior HDR` | Light House Showhome — Chef's Kitchen & Quartz Island |
-| `interior-hdr-calgary-living.webp` | `Interior HDR` | Light House Showhome — Walkout Lounge & Built-Ins (also used on 276 Bluerock Wy SW tour card) |
+| `interior-hdr-calgary-living.webp` | `Interior HDR` | Light House Showhome — Walkout Lounge & Built-Ins (also used on Detached Residential Showcase — Calgary, AB tour card) |
 | `interior-hdr-calgary-primary.webp` | `Interior HDR` | Light House Showhome — Primary Bedroom Suite |
 | `interior-hdr-calgary-ensuite.webp` | `Interior HDR` | Light House Showhome — 5-Piece Spa Ensuite |
 | `interior-hdr-calgary-staircase.webp` | `Interior HDR` | Light House Showhome — Architectural Staircase Foyer |
-| `exterior-calgary-twilight.webp` | `Exterior` | Light House Showhome — Front Architectural Elevation (also used on 19 Waterpointe Manor tour card) |
+| `exterior-calgary-twilight.webp` | `Exterior` | Light House Showhome — Front Architectural Elevation (also used on Custom Residential Listing — Calgary, AB tour card) |
 | `exterior-calgary-daylight.webp` | `Exterior` | Light House Showhome — Covered Walkout Patio |
-| `pre-drywall-olds-multifamily.webp` | `Pre-Drywall Scans` | 4510 51st Ave, Olds, AB Multi-Family Pre-Drywall Tour Card & Gallery |
-| `pre-drywall-creekview-calgary.webp` | `Pre-Drywall Scans` | 1333 Creekview Dr SW, Calgary Pre-Drywall iGUIDE Capture & Gallery |
+| `pre-drywall-olds-multifamily.webp` | `Pre-Drywall Scans` | Multi-Family Pre-Drywall Scan — Olds, AB Tour Card & Gallery |
+| `pre-drywall-custom-calgary.webp` | `Pre-Drywall Scans` | Custom Home Build — Calgary, AB Pre-Drywall iGUIDE Capture & Gallery |

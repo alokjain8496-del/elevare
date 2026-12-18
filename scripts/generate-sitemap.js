@@ -13,6 +13,7 @@ const ROUTES = [
   '/services/360-virtual-tours-calgary',
   '/services/real-estate-floor-plans-calgary',
   '/services/virtual-staging-calgary',
+  '/pricing',
   '/portfolio',
   '/blog',
   '/blog/rms-measurement-calgary-real-estate-listings',
@@ -27,8 +28,8 @@ const ROUTES = [
 const lastmod = new Date().toISOString().slice(0, 10);
 
 const urls = ROUTES.map((route) => {
-  const changefreq = route === '/' || route === '/blog' || route === '/services' ? 'weekly' : 'monthly';
-  const priority = route === '/' ? '1.0' : (route === '/services' || route.startsWith('/services/')) ? '0.9' : '0.7';
+  const changefreq = route === '/' || route === '/blog' || route === '/services' || route === '/pricing' ? 'weekly' : 'monthly';
+  const priority = route === '/' ? '1.0' : (route === '/services' || route === '/pricing' || route.startsWith('/services/')) ? '0.9' : '0.7';
   return `  <url>\n    <loc>${SITE_URL}${route === '/' ? '/' : route}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
 }).join('\n');
 
