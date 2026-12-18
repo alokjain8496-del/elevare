@@ -1,26 +1,9 @@
-# Elevare Studio - Free Bootstrap Business Template
-#### Preview
+# Elevares Studio — Official Website
 
- - [Demo](https://themewagon.github.io/elevare-studio/)
+Static website for **Elevares Studio** (`https://www.elevares.ca`), serving Calgary and surrounding areas in Alberta with iGUIDE® 3D virtual tours, RECA-compliant RMS measurements, HDR real estate photography, floor plans, virtual staging, and pre-drywall 360° construction scans.
 
-#### Download
- - [Download from ThemeWagon]()
+## Build
 
-## Getting Started
-
-Clone Repository
+```bash
+npm run build
 ```
-git clone https://github.com/themewagon/elevare-studio.git
-```
-
-## Author 
-```
-Design and code is completely written by WrapPixel design and development team.  
-```
-
-## License
-
- - Design and Code is Copyright &copy; [WrapPixel](https://www.wrappixel.com/)
- - Licensed cover under [MIT] 
- - Distributed by [ThemeWagon](https://themewagon.com)
-

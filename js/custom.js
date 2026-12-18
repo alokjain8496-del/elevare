@@ -32,8 +32,6 @@ $(function () {
             var prevBtn = carousel.querySelector('[data-projects-prev]');
             var nextBtn = carousel.querySelector('[data-projects-next]');
             var dotsContainer = carousel.querySelector('[data-projects-dots]');
-            var section = carousel.closest('.featured-projects');
-            var countEl = section ? section.querySelector('[data-projects-count]') : null;
             if (!track) {
                 return;
             }
@@ -62,10 +60,6 @@ $(function () {
             var scrollEndTimer = null;
             var isProgrammaticScroll = false;
             var targetScrollLeft = 0;
-
-            function formatTwoDigits(num) {
-                return num < 10 ? '0' + num : String(num);
-            }
 
             function getSlideOffset(index) {
                 if (!slides[index] || !slides[0]) {
@@ -118,16 +112,6 @@ $(function () {
                         dot.classList.toggle('is-active', isActive);
                         dot.setAttribute('aria-selected', isActive ? 'true' : 'false');
                     });
-                }
-                if (countEl) {
-                    var totalStr = formatTwoDigits(slides.length);
-                    if (visibleCount <= 1) {
-                        countEl.textContent = formatTwoDigits(currentIndex + 1) + ' / ' + totalStr;
-                    } else {
-                        var startNum = formatTwoDigits(currentIndex + 1);
-                        var endNum = formatTwoDigits(Math.min(slides.length, currentIndex + visibleCount));
-                        countEl.textContent = startNum + '–' + endNum + ' / ' + totalStr;
-                    }
                 }
             }
 
