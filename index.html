@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/images/logos/elevare-studio-favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/images/logos/elevare-studio-apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" as="image" href="/public/images/hero-showcase.webp" fetchpriority="high">
   <link rel="stylesheet" href="./libs/aos-master/dist/aos.css">
   <link rel="stylesheet" href="./css/styles.min.css" />
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "Elevares Studio", "alternateName": "Elevare Studio", "url": "https://www.elevares.ca/", "logo": "https://www.elevares.ca/images/logos/elevare-studio-favicon-512x512.png", "telephone": "+1-825-883-1177", "email": "info@elevares.ca", "address": {"@type": "PostalAddress", "streetAddress": "206 Elgin View SE", "addressLocality": "Calgary", "addressRegion": "AB", "postalCode": "T2Z 4N3", "addressCountry": "CA"}}, {"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Elevares Studio", "url": "https://www.elevares.ca/", "image": "https://www.elevares.ca/images/logos/elevare-studio-favicon-512x512.png", "telephone": "+1-825-883-1177", "email": "info@elevares.ca", "address": {"@type": "PostalAddress", "streetAddress": "206 Elgin View SE", "addressLocality": "Calgary", "addressRegion": "AB", "postalCode": "T2Z 4N3", "addressCountry": "CA"}, "areaServed": ["Calgary, AB", "Airdrie, AB", "Cochrane, AB", "Okotoks, AB", "Chestermere, AB", "Olds, AB"], "priceRange": "$$", "geo": {"@type": "GeoCoordinates", "latitude": 50.9163, "longitude": -113.9722}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "19:00"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Calgary Real Estate Media & Construction Scanning Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Real Estate Photography Calgary", "url": "https://www.elevares.ca/services/real-estate-photography-calgary"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "RMS Measurement Calgary", "url": "https://www.elevares.ca/services/rms-measurement-calgary"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "360 Virtual Tours & Pre-Drywall Scans Calgary", "url": "https://www.elevares.ca/services/360-virtual-tours-calgary"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Real Estate Floor Plans Calgary", "url": "https://www.elevares.ca/services/real-estate-floor-plans-calgary"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Virtual Staging Calgary", "url": "https://www.elevares.ca/services/virtual-staging-calgary"}}]}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Elevares Studio", "url": "https://www.elevares.ca/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When should builders schedule a pre-drywall 360° construction scan?", "acceptedAnswer": {"@type": "Answer", "text": "Book your scan right after framing, electrical runs, plumbing rough-ins, and HVAC ductwork pass inspection—immediately before insulation and drywall boarding begin. Our technician captures every stud, pipe, and junction box in a single, non-disruptive site visit so your schedule never slows down."}}, {"@type": "Question", "name": "How does a pre-drywall scan protect builders during warranty claims?", "acceptedAnswer": {"@type": "Answer", "text": "Your team receives a permanent, browser-accessible 3D digital twin showing exact rough-in locations behind finished drywall. If a warranty ticket comes in months later, site supervisors can verify pipe paths, shutoff valves, backing, and electrical lines remotely—preventing unnecessary drywall tear-outs and resolving trade accountability questions in minutes."}}, {"@type": "Question", "name": "Can homeowners use the 360° scan after possession?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Builders include the interactive iGUIDE link in their homeowner handover package as a digital \"X-ray\" blueprint. Homeowners can safely locate stud spacing, cabinet backing, plumbing stacks, and wiring before mounting TVs, installing shelving, or planning future basement developments."}}, {"@type": "Question", "name": "Do you scan multi-family developments and builds outside Calgary?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Based in southeast Calgary, Elevares Studio serves Airdrie, Cochrane, Okotoks, Chestermere, and Central Alberta communities like Olds—including multi-family builds such as our 4510 51st Ave construction scan project."}}, {"@type": "Question", "name": "Are your RMS measurements compliant with RECA standards in Alberta?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every residential measurement strictly follows the Real Estate Council of Alberta (RECA) Residential Measurement Standard—measuring detached homes and townhomes around the exterior foundation wall, apartment-style condos interior paint-to-paint, reporting below-grade walkout and basement levels separately from above-grade RMS totals, and adhering to the 2.13 m (7 ft) ceiling height and 2% accuracy tolerance rules."}}, {"@type": "Question", "name": "How fast is your turnaround for pre-drywall scans, RMS reports, and listing media?", "acceptedAnswer": {"@type": "Answer", "text": "Elevares Studio delivers pre-drywall 360° construction scans, RECA-compliant RMS measurement reports, dimensioned 2D/3D floor plans, virtual staging, and HDR real estate photography within a standard 24-hour turnaround."}}, {"@type": "Question", "name": "Can I bundle RMS measurements, floor plans, 360° tours, and photography in one visit?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Most Calgary Realtors and builders book a combined media package so one technician captures your certified RMS report, floor plans, interactive 360° tour, and listing photography in a single on-site appointment—saving coordination time and reducing per-listing cost."}}, {"@type": "Question", "name": "How should a job site or listing be prepared before your technician arrives?", "acceptedAnswer": {"@type": "Answer", "text": "For pre-drywall scans, ensure framing and MEP rough-ins are clear of loose tarps or stacked drywall blocking hallways. For active real estate listings, turn on all interior lights, open window blinds, and clear countertops and floors so your 360° tour and photos look bright and market-ready."}}]}]</script>
@@ -28,26 +29,41 @@
   <header class="header border-4 border-primary border-top position-fixed start-0 top-0 w-100"><div class="container"><div class="header-wrapper d-flex align-items-center justify-content-between"><div class="logo flex-shrink-0"><a href="/" class="logo-white"><img src="./images/logos/logo.webp" alt="Elevares Studio logo" class="img-fluid" decoding="async" width="190" height="64"></a><a href="/" class="logo-dark"><img src="./images/logos/logo.webp" alt="Elevares Studio logo" class="img-fluid" decoding="async" width="190" height="64"></a></div><nav class="desktop-nav d-none d-lg-flex align-items-center" aria-label="Main navigation"><a href="/services" class="desktop-nav-link">Services</a><a href="/portfolio" class="desktop-nav-link">Portfolio</a><a href="/#pricing" class="desktop-nav-link">Pricing</a><a href="/blog" class="desktop-nav-link">Blog</a><a href="/contact" class="desktop-nav-link">Contact Us</a><a href="/about-us" class="desktop-nav-link">About Us</a></nav><div class="d-none d-lg-flex align-items-center flex-shrink-0"><a href="/contact" class="header-book-cta"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg><span>Book a Shoot</span></a></div><div class="btn-group d-lg-none"><button class="btn btn-secondary toggle-menu round-45 p-2 d-flex align-items-center justify-content-center bg-white rounded-circle" type="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false" aria-label="Open site menu"><iconify-icon icon="solar:hamburger-menu-line-duotone" class="menu-icon fs-8 text-dark"></iconify-icon></button><ul class="dropdown-menu dropdown-menu-end p-4"><div class="d-flex flex-column gap-6"><div class="hstack justify-content-between border-bottom pb-6"><p class="mb-0 fs-5 text-dark">Menu</p><button type="button" class="btn-close opacity-75" aria-label="Close"></button></div><ul class="header-menu list-unstyled mb-0 d-flex flex-column gap-2"><li class="header-item"><a href="/services" class="header-link hstack gap-2 fs-7 fw-bold text-dark">Services</a></li><li class="header-item"><a href="/portfolio" class="header-link hstack gap-2 fs-7 fw-bold text-dark">Portfolio</a></li><li class="header-item"><a href="/#pricing" class="header-link hstack gap-2 fs-7 fw-bold text-dark">Pricing</a></li><li class="header-item"><a href="/blog" class="header-link hstack gap-2 fs-7 fw-bold text-dark">Blog</a></li><li class="header-item"><a href="/contact" class="header-link hstack gap-2 fs-7 fw-bold text-dark">Contact Us</a></li><li class="header-item"><a href="/about-us" class="header-link hstack gap-2 fs-7 fw-bold text-dark">About Us</a></li></ul><a href="/contact" class="header-book-cta w-100"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg><span>Book a Shoot</span></a><div><a class="text-dark" href="tel:+18258831177">+1 (825) 883-1177</a><a class="fs-8 text-dark fw-bold d-block" href="mailto:info@elevares.ca">info@elevares.ca</a></div></div></ul></div></div></div></header>
 
   <div class="page-wrapper overflow-hidden">
-    <section class="banner-section elevare-hero position-relative d-flex align-items-center min-vh-100">
-      <video class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover" autoplay muted loop playsinline preload="metadata" poster="./images/services/services_2.webp">
-        <source src="./images/backgrounds/landingpagevideo.mp4" type="video/mp4" />
-      </video>
+    <section class="banner-section elevare-hero position-relative d-flex align-items-center">
+      <!-- Hero Showcase Backdrop: swap /public/images/hero-showcase.webp with your compressed hero photo,
+           or replace <img> with a <3MB muted WebM/MP4 loop:
+           <video class="elevare-hero-img" autoplay muted loop playsinline preload="none" poster="/public/images/hero-showcase.webp" aria-hidden="true"><source src="/public/images/hero-loop.webm" type="video/webm"></video> -->
+      <div class="elevare-hero-media" aria-hidden="true">
+        <img
+          src="/public/images/hero-showcase.webp"
+          alt="Calgary luxury real estate interior captured with iGUIDE 360° camera and HDR photography"
+          class="elevare-hero-img"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+          decoding="async">
+      </div>
       <div class="container position-relative z-1">
         <div class="row">
-          <div class="col-xl-7">
+          <div class="col-xl-8 col-lg-9">
             <div class="elevare-hero-content">
-              <p class="hero-kicker text-uppercase fw-semibold letter-spacing text-primary mb-4">Calgary Real Estate Media</p>
-              <h1 class="hero-title text-white mb-0">Showcase Properties<br>Like Never Before</h1>
-              <p class="hero-copy text-white mb-0">Professional 360° virtual tours, RMS measurements, floor plans, and virtual staging designed to help Calgary real estate professionals market properties with confidence and stand out in a competitive market.</p>
-              <div class="hero-actions hstack flex-wrap gap-3">
-                <a href="/contact" class="btn hero-primary-btn"><span class="btn-text">Book a Shoot</span><iconify-icon icon="lucide:arrow-up-right" class="btn-icon bg-white text-dark round-52 rounded-circle hstack justify-content-center fs-7 shadow-sm"></iconify-icon></a>
-                <a href="#portfolio" class="btn hero-secondary-btn"><span class="btn-text">View Property Tours</span></a>
+              <p class="hero-kicker text-uppercase fw-bold mb-3">CALGARY &amp; AREA REAL ESTATE MEDIA • 24-HR TURNAROUND</p>
+              <h1 class="hero-title text-white mb-0">RECA-Compliant RMS, HDR Photography &amp; 3D Scans</h1>
+              <p class="hero-copy text-white mb-0">Powered by iGUIDE®. Built for Calgary Realtors, custom home builders, and multi-family developers—delivered in 24 hours.</p>
+              <div class="hero-actions d-flex flex-wrap align-items-center gap-3">
+                <a href="/contact" class="hero-terracotta-btn">
+                  <span>Book a Shoot</span>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+                <a href="/#pricing" class="hero-outline-btn">
+                  <span>Explore Pricing</span>
+                </a>
               </div>
-              <div class="hero-trust-bar" aria-label="Elevare Studio service highlights">
-                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> RMS Measurements</span>
-                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> 360° Virtual Tours</span>
-                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> Floor Plans</span>
-                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> Virtual Staging</span>
+              <div class="hero-trust-bar" aria-label="Elevares Studio service highlights">
+                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> RECA RMS Certified</span>
+                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> iGUIDE® 360° Tours</span>
+                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> HDR Photography</span>
+                <span class="hero-trust-pill"><span aria-hidden="true">✓</span> 24-Hour Turnaround</span>
               </div>
             </div>
           </div>
@@ -126,9 +142,9 @@
       <div class="container">
         <div class="featured-projects-header row align-items-end justify-content-between g-3 mb-7">
           <div class="col-lg-8">
-            <p class="featured-projects-kicker text-uppercase fw-semibold letter-spacing mb-2">Featured Portfolio</p>
-            <h2 class="mb-3">Explore Our Featured Property Tours</h2>
-            <p class="fs-5 mb-0">Step inside residential, multi-family, and commercial properties across Calgary and Alberta through interactive 3D tours.</p>
+            <p class="featured-projects-kicker text-uppercase fw-semibold letter-spacing mb-2">Interactive 360° Portfolio</p>
+            <h2 class="mb-3">Explore Our Featured 360° Property Tours</h2>
+            <p class="fs-5 mb-0">Step inside residential listings and pre-drywall construction builds across Calgary and Central Alberta—click any card to launch the live iGUIDE® 360° digital twin.</p>
           </div>
           <div class="col-lg-4 d-flex justify-content-lg-end">
             <div class="featured-projects-meta" aria-live="polite">
@@ -138,7 +154,7 @@
           </div>
         </div>
 
-        <div class="featured-projects-carousel" data-projects-carousel data-max-projects="6" role="region" aria-roledescription="carousel" aria-label="Featured property tours">
+        <div class="featured-projects-carousel" data-projects-carousel data-max-projects="6" role="region" aria-roledescription="carousel" aria-label="Featured 360 degree property tours">
           <button type="button" class="projects-carousel-arrow projects-carousel-prev" data-projects-prev aria-label="Previous project">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
           </button>
@@ -146,105 +162,125 @@
           <div class="featured-projects-viewport">
             <div class="featured-projects-track" data-projects-track tabindex="0" aria-label="Property tour slides">
               <article class="featured-project-slide" data-project-slide>
-                <div class="card featured-project-card h-100 border-0 text-dark overflow-hidden">
-                  <div class="featured-project-media-wrap position-relative">
-                    <div class="project-card-media iguide-embed">
-                      <iframe
-                        src="https://youriguide.com/embed/4510_51st_ave_olds_ab?page=video&amp;minfp=1&amp;loop=1&amp;autostart=1&amp;bgcolor=FFFFFF&amp;pano=30008"
-                        title="4510 51st Ave, Olds, AB Multi-Family Interactive Tour"
+                <div class="card interactive-tour-card featured-project-card h-100 border-0 text-dark overflow-hidden">
+                  <div class="tour-card-media-wrap">
+                    <a href="https://youriguide.com/4510_51st_ave_olds_ab" target="_blank" rel="noopener noreferrer" class="tour-card-thumb-link" aria-label="Launch Live 360° Tour for 4510 51st Ave, Olds, AB">
+                      <img
+                        src="/public/images/portfolio/pre-drywall-olds-multifamily.webp"
+                        alt="4510 51st Ave, Olds, AB multi-family pre-drywall 360° construction scan showing framing and rough-ins"
+                        class="tour-card-thumb"
+                        width="1280"
+                        height="720"
                         loading="lazy"
-                        scrolling="no"
-                        frameborder="0"
-                        allowfullscreen>
-                      </iframe>
-                    </div>
-                    <span class="featured-project-tag featured-project-tag-commercial">Commercial</span>
+                        decoding="async">
+                      <span class="tour-card-badge tour-card-badge-scan"><span class="tour-badge-dot" aria-hidden="true"></span>Pre-Drywall 360° Scan</span>
+                      <span class="tour-card-360-chip" aria-hidden="true">360° iGUIDE®</span>
+                    </a>
                   </div>
                   <div class="card-body d-flex flex-column">
                     <div class="featured-project-meta-row">
-                      <span class="featured-project-category">Commercial</span>
+                      <span class="featured-project-category">Multi-Family · Hero Scan</span>
                       <span class="featured-project-location">Olds, AB</span>
                     </div>
-                    <h3 class="featured-project-title">Multi-Family Home Project</h3>
-                    <p class="featured-project-services mb-0">Construction Scan • Floor Plan • Virtual Tour</p>
+                    <h3 class="featured-project-title">4510 51st Ave, Olds, AB</h3>
+                    <p class="featured-project-services mb-4">Pre-Drywall Construction Scan • Dimensioned Floor Plan • 360° Digital Twin</p>
+                    <a href="https://youriguide.com/4510_51st_ave_olds_ab" target="_blank" rel="noopener noreferrer" class="tour-launch-btn mt-auto">
+                      <span>Launch Live 360° Tour</span>
+                      <span class="tour-launch-arrow" aria-hidden="true">↗</span>
+                    </a>
                   </div>
                 </div>
               </article>
 
               <article class="featured-project-slide" data-project-slide>
-                <div class="card featured-project-card h-100 border-0 text-dark overflow-hidden">
-                  <div class="featured-project-media-wrap position-relative">
-                    <div class="project-card-media iguide-embed">
-                      <iframe
-                        src="https://youriguide.com/embed/276_bluerock_wy_sw_calgary_ab?nomenu=1&amp;nomap=1&amp;nogallery=1&amp;nodetails=1&amp;noextvideo=1&amp;minfp=1&amp;loop=1&amp;autostart=1&amp;nox=1&amp;nocontactform=1&amp;bgcolor=FFFFFF"
-                        title="276 Bluerock Wy SW Interactive Tour"
+                <div class="card interactive-tour-card featured-project-card h-100 border-0 text-dark overflow-hidden">
+                  <div class="tour-card-media-wrap">
+                    <a href="https://youriguide.com/276_bluerock_wy_sw_calgary_ab" target="_blank" rel="noopener noreferrer" class="tour-card-thumb-link" aria-label="Launch Live 360° Tour for 276 Bluerock Wy SW, Calgary, AB">
+                      <img
+                        src="/public/images/portfolio/interior-hdr-calgary-living.webp"
+                        alt="276 Bluerock Wy SW, Calgary residential living area and kitchen featured in live 360° iGUIDE tour"
+                        class="tour-card-thumb"
+                        width="1280"
+                        height="720"
                         loading="lazy"
-                        scrolling="no"
-                        frameborder="0"
-                        allowfullscreen>
-                      </iframe>
-                    </div>
-                    <span class="featured-project-tag">Residential</span>
+                        decoding="async">
+                      <span class="tour-card-badge"><span class="tour-badge-dot" aria-hidden="true"></span>Live 360° iGUIDE Tour</span>
+                      <span class="tour-card-360-chip" aria-hidden="true">360° iGUIDE®</span>
+                    </a>
                   </div>
                   <div class="card-body d-flex flex-column">
                     <div class="featured-project-meta-row">
                       <span class="featured-project-category">Residential</span>
                       <span class="featured-project-location">Calgary, AB</span>
                     </div>
-                    <h3 class="featured-project-title">Residential Property Tour</h3>
-                    <p class="featured-project-services mb-0">RMS Measurement • Floor Plan • Virtual Tour</p>
+                    <h3 class="featured-project-title">276 Bluerock Wy SW</h3>
+                    <p class="featured-project-services mb-4">RECA RMS Measurement • Floor Plan • Live 360° Walkthrough</p>
+                    <a href="https://youriguide.com/276_bluerock_wy_sw_calgary_ab" target="_blank" rel="noopener noreferrer" class="tour-launch-btn mt-auto">
+                      <span>Launch Live 360° Tour</span>
+                      <span class="tour-launch-arrow" aria-hidden="true">↗</span>
+                    </a>
                   </div>
                 </div>
               </article>
 
               <article class="featured-project-slide" data-project-slide>
-                <div class="card featured-project-card h-100 border-0 text-dark overflow-hidden">
-                  <div class="featured-project-media-wrap position-relative">
-                    <div class="project-card-media iguide-embed">
-                      <iframe
-                        src="https://youriguide.com/embed/150b00aa-61fb-4a0d-9f92-371a00edafea?bgcolor=FFFFFF"
-                        title="1333 Creekview Dr SW Interactive Tour"
+                <div class="card interactive-tour-card featured-project-card h-100 border-0 text-dark overflow-hidden">
+                  <div class="tour-card-media-wrap">
+                    <a href="https://youriguide.com/150b00aa-61fb-4a0d-9f92-371a00edafea" target="_blank" rel="noopener noreferrer" class="tour-card-thumb-link" aria-label="Launch Live 360° Tour for 1333 Creekview Dr SW, Calgary, AB">
+                      <img
+                        src="/public/images/portfolio/pre-drywall-creekview-calgary.webp"
+                        alt="1333 Creekview Dr SW, Calgary residential pre-drywall framing and plumbing rough-in 360° scan"
+                        class="tour-card-thumb"
+                        width="1280"
+                        height="720"
                         loading="lazy"
-                        scrolling="no"
-                        frameborder="0"
-                        allowfullscreen>
-                      </iframe>
+                        decoding="async">
+                      <span class="tour-card-badge tour-card-badge-scan"><span class="tour-badge-dot" aria-hidden="true"></span>Pre-Drywall 360° Scan</span>
+                      <span class="tour-card-360-chip" aria-hidden="true">360° iGUIDE®</span>
+                    </a>
+                  </div>
+                  <div class="card-body d-flex flex-column">
+                    <div class="featured-project-meta-row">
+                      <span class="featured-project-category">Residential Build</span>
+                      <span class="featured-project-location">Calgary, AB</span>
                     </div>
-                    <span class="featured-project-tag">Residential</span>
+                    <h3 class="featured-project-title">1333 Creekview Dr SW</h3>
+                    <p class="featured-project-services mb-4">Pre-Drywall Construction Scan • Floor Plan • Warranty Archive</p>
+                    <a href="https://youriguide.com/150b00aa-61fb-4a0d-9f92-371a00edafea" target="_blank" rel="noopener noreferrer" class="tour-launch-btn mt-auto">
+                      <span>Launch Live 360° Tour</span>
+                      <span class="tour-launch-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="featured-project-slide" data-project-slide>
+                <div class="card interactive-tour-card featured-project-card h-100 border-0 text-dark overflow-hidden">
+                  <div class="tour-card-media-wrap">
+                    <a href="https://youriguide.com/19_waterpointe_manor_calgary_ab" target="_blank" rel="noopener noreferrer" class="tour-card-thumb-link" aria-label="Launch Live 360° Tour for 19 Waterpointe Manor, Calgary, AB">
+                      <img
+                        src="/public/images/portfolio/exterior-calgary-twilight.webp"
+                        alt="19 Waterpointe Manor, Calgary custom residential home featured in live 360° iGUIDE tour"
+                        class="tour-card-thumb"
+                        width="1280"
+                        height="720"
+                        loading="lazy"
+                        decoding="async">
+                      <span class="tour-card-badge"><span class="tour-badge-dot" aria-hidden="true"></span>Live 360° iGUIDE Tour</span>
+                      <span class="tour-card-360-chip" aria-hidden="true">360° iGUIDE®</span>
+                    </a>
                   </div>
                   <div class="card-body d-flex flex-column">
                     <div class="featured-project-meta-row">
                       <span class="featured-project-category">Residential</span>
                       <span class="featured-project-location">Calgary, AB</span>
                     </div>
-                    <h3 class="featured-project-title">Residential Construction Scan</h3>
-                    <p class="featured-project-services mb-0">Construction Scan • Floor Plan • Virtual Tour</p>
-                  </div>
-                </div>
-              </article>
-
-              <article class="featured-project-slide" data-project-slide>
-                <div class="card featured-project-card h-100 border-0 text-dark overflow-hidden">
-                  <div class="featured-project-media-wrap position-relative">
-                    <div class="project-card-media iguide-embed">
-                      <iframe
-                        src="https://youriguide.com/embed/19_waterpointe_manor_calgary_ab?nomenu=1&amp;nomap=1&amp;nogallery=1&amp;nodetails=1&amp;noextvideo=1&amp;minfp=1&amp;loop=1&amp;autostart=1&amp;nox=1&amp;nocontactform=1&amp;bgcolor=FFFFFF"
-                        title="19 Waterpointe Manor Interactive Tour"
-                        loading="lazy"
-                        scrolling="no"
-                        frameborder="0"
-                        allowfullscreen>
-                      </iframe>
-                    </div>
-                    <span class="featured-project-tag">Residential</span>
-                  </div>
-                  <div class="card-body d-flex flex-column">
-                    <div class="featured-project-meta-row">
-                      <span class="featured-project-category">Residential</span>
-                      <span class="featured-project-location">Calgary, AB</span>
-                    </div>
-                    <h3 class="featured-project-title">Residential Listing Showcase</h3>
-                    <p class="featured-project-services mb-0">RMS Measurement • Floor Plan • Virtual Tour</p>
+                    <h3 class="featured-project-title">19 Waterpointe Manor</h3>
+                    <p class="featured-project-services mb-4">RECA RMS Measurement • Floor Plan • Interactive Listing Tour</p>
+                    <a href="https://youriguide.com/19_waterpointe_manor_calgary_ab" target="_blank" rel="noopener noreferrer" class="tour-launch-btn mt-auto">
+                      <span>Launch Live 360° Tour</span>
+                      <span class="tour-launch-arrow" aria-hidden="true">↗</span>
+                    </a>
                   </div>
                 </div>
               </article>
@@ -259,6 +295,313 @@
           <div class="featured-projects-footer">
             <div class="featured-projects-dots" data-projects-dots role="tablist" aria-label="Choose a property tour slide"></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="photo-showcase-section py-5 py-lg-10 bg-elevare-cream" id="photography-showcase" data-gallery-root>
+      <div class="container">
+        <div class="row align-items-end justify-content-between g-3 mb-5">
+          <div class="col-xl-7">
+            <p class="elevare-eyebrow mb-2">HDR Photography &amp; Field Capture</p>
+            <h2 class="mb-3" style="color: var(--elevare-navy);">Selected Photography &amp; Project Showcase</h2>
+            <p class="fs-5 mb-0" style="color: rgba(29, 41, 57, 0.78);">Inspect true-to-life interior HDR, twilight &amp; daylight exteriors, and pre-drywall framing documentation captured across Calgary and Central Alberta. Click any photo to view full-screen.</p>
+          </div>
+          <div class="col-xl-5 d-flex justify-content-xl-end">
+            <div class="photo-filter-pills" role="tablist" aria-label="Filter project photography by category">
+              <button type="button" class="photo-filter-pill is-active" data-gallery-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="photo-filter-pill" data-gallery-filter="interior-hdr" role="tab" aria-selected="false">Interior HDR</button>
+              <button type="button" class="photo-filter-pill" data-gallery-filter="exterior" role="tab" aria-selected="false">Exterior</button>
+              <button type="button" class="photo-filter-pill" data-gallery-filter="pre-drywall" role="tab" aria-selected="false">Pre-Drywall Scans</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drop-in Project Photos: swap any .webp image inside /public/images/portfolio/ using the same filename
+             (see /public/images/portfolio/README.md) or duplicate a .photo-gallery-item card to add more shots. -->
+        <div class="photo-gallery-grid" data-gallery-grid>
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="interior-hdr">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/interior-hdr-calgary-kitchen.webp"
+              data-lightbox-title="Light House Showhome — Chef’s Kitchen &amp; Island"
+              data-lightbox-category="Interior HDR"
+              data-lightbox-caption="Balanced window-pull HDR architectural photography — Light House Homes, Calgary Area"
+              aria-label="Inspect full-screen: Light House Showhome Chef's Kitchen and Island">
+              <img
+                src="/public/images/portfolio/interior-hdr-calgary-kitchen.webp"
+                alt="Light House Showhome custom dark-wood chef's kitchen with oversized quartz island in interior HDR"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Interior HDR</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">Chef’s Kitchen &amp; Quartz Island</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="exterior">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/exterior-calgary-twilight.webp"
+              data-lightbox-title="Light House Showhome — Front Architectural Elevation"
+              data-lightbox-category="Exterior"
+              data-lightbox-caption="Wide-angle exterior architectural photography — Light House Homes, Alberta"
+              aria-label="Inspect full-screen: Light House Showhome Front Architectural Elevation">
+              <img
+                src="/public/images/portfolio/exterior-calgary-twilight.webp"
+                alt="Light House Showhome custom two-storey dark slate siding and natural stone exterior in Alberta"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Exterior</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">Showhome Front Elevation</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="pre-drywall">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/pre-drywall-olds-multifamily.webp"
+              data-lightbox-title="4510 51st Ave — Multi-Family Pre-Drywall Scan"
+              data-lightbox-category="Pre-Drywall Scans"
+              data-lightbox-caption="Exposed framing, PEX plumbing, electrical &amp; HVAC rough-in archive — Olds, AB"
+              aria-label="Inspect full-screen: 4510 51st Ave Multi-Family Pre-Drywall Scan">
+              <img
+                src="/public/images/portfolio/pre-drywall-olds-multifamily.webp"
+                alt="Multi-family residential build at 4510 51st Ave Olds AB documented at pre-drywall framing and MEP stage"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill photo-gallery-cat-scan">Pre-Drywall Scans</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">4510 51st Ave Multi-Family Scan</strong>
+                  <span class="photo-gallery-loc">Olds, AB · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="interior-hdr">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/interior-hdr-calgary-living.webp"
+              data-lightbox-title="Light House Showhome — Walkout Lounge &amp; Built-Ins"
+              data-lightbox-category="Interior HDR"
+              data-lightbox-caption="True-to-life window exposure &amp; warm ambient HDR — Light House Homes, Calgary Area"
+              aria-label="Inspect full-screen: Light House Showhome Walkout Lounge and Built-Ins">
+              <img
+                src="/public/images/portfolio/interior-hdr-calgary-living.webp"
+                alt="Light House Showhome walkout media lounge with custom walnut built-in cabinetry and bright windows"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Interior HDR</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">Walkout Lounge &amp; Media Built-Ins</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="interior-hdr">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/interior-hdr-calgary-primary.webp"
+              data-lightbox-title="Light House Showhome — Primary Bedroom Suite"
+              data-lightbox-category="Interior HDR"
+              data-lightbox-caption="Crisp wide-angle architectural HDR with balanced outdoor views — Light House Homes"
+              aria-label="Inspect full-screen: Light House Showhome Primary Bedroom Suite">
+              <img
+                src="/public/images/portfolio/interior-hdr-calgary-primary.webp"
+                alt="Light House Showhome primary bedroom suite with feature panelling, chandelier, and wide Alberta views"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Interior HDR</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">Primary Bedroom Suite</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="exterior">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/exterior-calgary-daylight.webp"
+              data-lightbox-title="Light House Showhome — Covered Walkout Patio"
+              data-lightbox-category="Exterior"
+              data-lightbox-caption="Covered concrete patio framing expansive Alberta views — Light House Homes"
+              aria-label="Inspect full-screen: Light House Showhome Covered Walkout Patio">
+              <img
+                src="/public/images/portfolio/exterior-calgary-daylight.webp"
+                alt="Light House Showhome covered walkout concrete patio with dark columns overlooking open Alberta views"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Exterior</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">Covered Walkout Patio</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="interior-hdr">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/interior-hdr-calgary-ensuite.webp"
+              data-lightbox-title="Light House Showhome — 5-Piece Spa Ensuite"
+              data-lightbox-category="Interior HDR"
+              data-lightbox-caption="Freestanding soaker tub, custom vanity lighting &amp; walk-in closet vista — Light House Homes"
+              aria-label="Inspect full-screen: Light House Showhome 5-Piece Spa Ensuite">
+              <img
+                src="/public/images/portfolio/interior-hdr-calgary-ensuite.webp"
+                alt="Light House Showhome 5-piece spa ensuite featuring freestanding soaker tub and warm backlit mirrors"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Interior HDR</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">5-Piece Spa Ensuite</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="interior-hdr">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/interior-hdr-calgary-staircase.webp"
+              data-lightbox-title="Light House Showhome — Architectural Staircase Foyer"
+              data-lightbox-category="Interior HDR"
+              data-lightbox-caption="Two-storey open staircase, black metal balusters &amp; feature windows — Light House Homes"
+              aria-label="Inspect full-screen: Light House Showhome Architectural Staircase Foyer">
+              <img
+                src="/public/images/portfolio/interior-hdr-calgary-staircase.webp"
+                alt="Light House Showhome bright two-storey foyer with white oak staircase and modern metal railing"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill">Interior HDR</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">Architectural Staircase Foyer</strong>
+                  <span class="photo-gallery-loc">Light House Showhome · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="photo-gallery-item" data-gallery-item data-gallery-category="pre-drywall">
+            <button
+              type="button"
+              class="photo-gallery-trigger"
+              data-lightbox-open
+              data-lightbox-src="/public/images/portfolio/pre-drywall-creekview-calgary.webp"
+              data-lightbox-title="1333 Creekview Dr SW — Custom Pre-Drywall"
+              data-lightbox-category="Pre-Drywall Scans"
+              data-lightbox-caption="Live iGUIDE® framing &amp; mechanical rough-in digital twin — Calgary, AB"
+              aria-label="Inspect full-screen: 1333 Creekview Dr SW Custom Pre-Drywall">
+              <img
+                src="/public/images/portfolio/pre-drywall-creekview-calgary.webp"
+                alt="1333 Creekview Dr SW Calgary pre-drywall framing and iGUIDE floor plan rough-in documentation"
+                class="photo-gallery-img"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async">
+              <span class="photo-gallery-overlay">
+                <span class="photo-gallery-cat-pill photo-gallery-cat-scan">Pre-Drywall Scans</span>
+                <span class="photo-gallery-caption-wrap">
+                  <strong class="photo-gallery-title">1333 Creekview Dr SW Rough-In</strong>
+                  <span class="photo-gallery-loc">Calgary, AB · Click to expand</span>
+                </span>
+              </span>
+            </button>
+          </article>
+        </div>
+
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mt-5">
+          <p class="mb-0 small" style="color: rgba(29, 41, 57, 0.72);" data-gallery-status>Showing 9 showcase photos · Click any image to open full-screen</p>
+          <a href="/portfolio" class="builder-inline-link">View Full Portfolio &amp; Case Studies</a>
+        </div>
+      </div>
+
+      <div class="elevare-lightbox" data-lightbox-modal role="dialog" aria-modal="true" aria-labelledby="elevareLightboxTitle" hidden>
+        <div class="elevare-lightbox-backdrop" data-lightbox-close></div>
+        <div class="elevare-lightbox-dialog">
+          <button type="button" class="elevare-lightbox-close" data-lightbox-close aria-label="Close full-screen photo viewer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+          </button>
+          <button type="button" class="elevare-lightbox-nav elevare-lightbox-prev" data-lightbox-prev aria-label="Previous photo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="m12 19-7-7 7-7"></path></svg>
+          </button>
+          <figure class="elevare-lightbox-figure mb-0">
+            <img alt="" class="elevare-lightbox-img" data-lightbox-img>
+            <figcaption class="elevare-lightbox-meta">
+              <div>
+                <span class="elevare-lightbox-cat" data-lightbox-cat></span>
+                <h3 id="elevareLightboxTitle" class="elevare-lightbox-title mb-1" data-lightbox-title></h3>
+                <p class="elevare-lightbox-caption mb-0" data-lightbox-caption></p>
+              </div>
+              <span class="elevare-lightbox-counter" data-lightbox-counter>1 / 6</span>
+            </figcaption>
+          </figure>
+          <button type="button" class="elevare-lightbox-nav elevare-lightbox-next" data-lightbox-next aria-label="Next photo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
         </div>
       </div>
     </section>
@@ -349,7 +692,7 @@
             <p class="fs-5 mb-3">At Elevares Studio, we help custom homebuilders, multi-family developers, and real estate agents across Calgary and Olds showcase and document properties with pre-drywall 360° construction scans, certified RMS measurements, dimensioned floor plans, and crisp real estate photography.</p>
             <p class="fs-5 mb-0">Our reliable 24-hour turnaround, clear visual records, and interactive buyer experiences protect builders during warranty service and help properties stand out in Alberta’s competitive market.</p>
           </div>
-          <div class="col-xl-6"><img src="./images/services/services_2.webp" class="img-fluid rounded-3" alt="Elevares Studio Calgary real estate and builder media production" loading="lazy" decoding="async"></div>
+          <div class="col-xl-6"><img src="./images/services/services_2.webp" class="img-fluid rounded-3" alt="Elevares Studio Calgary real estate and builder media production" width="1587" height="991" loading="lazy" decoding="async"></div>
         </div>
       </div>
     </section>

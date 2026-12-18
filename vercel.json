@@ -193,6 +193,11 @@
       "source": "/html/index.html",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/pricing",
+      "destination": "/#pricing",
+      "statusCode": 301
     }
   ]
 }
